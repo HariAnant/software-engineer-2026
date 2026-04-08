@@ -1,0 +1,63 @@
+CS Subjects Roadmap for Software Engineering Interviews (India Focus)
+
+Phase 1: The Absolute Core (Problem Solving & Logic)
+
+1. Data Structures and Algorithms (DSA)
+- Why it's important: This is the ultimate filter for software engineering interviews in India (from startups to FAANG). It is the science of storing data efficiently and writing step-by-step logic to solve problems.
+- Effect on your foundation: It trains your brain to write highly optimized code. You will learn to evaluate how fast your code runs (Time Complexity) and how much memory it uses (Space Complexity). Without this, you cannot build scalable software.
+
+2. Discrete Mathematics
+- Why it's important: The mathematical language of computer science. It covers logic, set theory, combinatorics, and graph theory.
+- Effect on your foundation: If you want to be exceptional at DSA (especially dynamic programming and graph algorithms) or understand how databases process relational algebra, this subject sharpens your pure logical reasoning.
+
+
+Phase 2: The "Big 4" Core CS Subjects (Interview Favorites)
+
+3. Object-Oriented Programming (OOP)
+- Why it's important: It is the primary programming paradigm used in the industry (Java, C++, Python, C#). It maps real-world entities to code.
+- Effect on your foundation: It teaches you how to write code that is clean, modular, reusable, and easy to maintain. Mastering Concepts like Abstraction, Encapsulation, Inheritance, and Polymorphism is the prerequisite for Low-Level Design (LLD).
+
+4. Database Management Systems (DBMS / SQL)
+- Why it's important: Every application interacts with data. You need to know how to store, retrieve, and manage data efficiently without data loss.
+- Effect on your foundation: You will learn how to design database schemas (Normalization), write efficient SQL queries, and understand how databases handle concurrent users without corrupting data (ACID properties, indexing, transactions). This is non-negotiable for Backend Development.
+
+5. Operating Systems (OS)
+- Why it's important: It explains how software actually talks to the hardware (CPU, Memory, Disk). 
+- Effect on your foundation: You will learn about multi-threading, concurrency, deadlocks, and memory management. When you build complex backend systems that need to handle millions of requests simultaneously, your OS knowledge prevents your app from crashing due to memory leaks or race conditions.
+
+6. Computer Networks (CN)
+- Why it's important: It is the backbone of the Internet and distributed systems. It explains how a message travels from your phone to a server in the US in milliseconds.
+- Effect on your foundation: Crucial for Web Development and System Design. You will understand HTTP/HTTPS, TCP/UDP protocols, DNS, IP addressing, and API communication. It helps you debug network latency and build secure web applications.
+
+
+Phase 3: Architecture & Engineering
+
+7. System Design (High Level & Low Level)
+- Why it's important: While DSA is about writing efficient code for a single function, System Design is about architecting the entire application to handle massive scale (e.g., designing Netflix or WhatsApp).
+- Effect on your foundation: It transitions you from a "coder" to an "architect." You will learn about Load Balancers, Caching (Redis), Microservices, Message Queues (Kafka), and Database Sharding. *Note: For freshers, basics are expected, but it becomes critical for mid-to-senior roles.*
+
+8. Software Engineering
+- Why it's important: Writing code is only 20% of a software engineer's job. This subject teaches you the actual industry workflow.
+- Effect on your foundation: You will learn the Software Development Life Cycle (SDLC), Agile methodologies, Version Control (Git/GitHub), CI/CD pipelines, and writing Unit Tests. It makes you a "ready-to-hire" professional who knows how to work in a team.
+
+
+Phase 4: AI/ML Foundations 
+
+9. Linear Algebra & Calculus
+- Why it's important: AI models and Neural Networks are essentially massive mathematical equations. Data is represented as matrices (tensors).
+- Effect on your foundation: Linear algebra helps you understand how data is transformed over multiple layers. Calculus (specifically derivatives) is the engine behind "Gradient Descent"—the algorithm that actually allows a machine learning model to "learn" and correct its mistakes.
+
+10. Probability and Statistics
+- Why it's important: AI is not exact; it is probabilistic. It's about predicting the most likely outcome based on historical data.
+- Effect on your foundation: Essential for understanding Data Science. It helps you analyze data distributions, understand algorithms like Naive Bayes or Logistic Regression, and evaluate whether your AI model is actually accurate (using metrics like Precision, Recall, and F1 Scores).
+
+11. Machine Learning & Deep Learning Basics
+- Why it's important: The actual application of the math mentioned above using code.
+- Effect on your foundation: You will learn supervised/unsupervised learning, how to train models using frameworks like PyTorch or TensorFlow, and how to deploy these models into real-world applications.
+
+
+Summary of Priority for Interview Prep (India Focus):
+1. Top Priority (60% of effort): Data Structures & Algorithms + Object-Oriented Programming + LeetCode/GeeksforGeeks practice.
+2. Medium Priority (30% of effort): OS, DBMS, Computer Networks (You will be asked standard theory questions and SQL queries from these in technical rounds).
+3. Advanced Priority (10% of effort): System Design basics and standard Software Engineering practices (Git, REST APIs).
+4. Specialization: Only dive deep into the AI/ML math (Linear Algebra/Stats) if you are specifically targeting Data Science, AI Engineer, or ML roles.
